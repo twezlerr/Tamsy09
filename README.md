@@ -1,5 +1,6 @@
 
-<img width="600" height="200" alt="image" src="https://github.com/user-attachments/assets/0f398bad-0f22-4519-a5e0-98e3928173ec" />
+<img width="600" height="200" alt="image" src="https://github.com/user-attachments/assets/590b18cd-3585-46e5-830d-de06dc7a90ec" />
+
 
 
 Zack ㅤ,  Zackary ㅤㅤㅤㅤㅤㅤㅤㅤ 𓂃 ㅤㅤㅤㅤㅤㅤㅤㅤㅤ He , Xeㅤㅤㅤㅤㅤㅤㅤㅤㅤ𓂃   Fifteen
@@ -7,7 +8,8 @@ Zack ㅤ,  Zackary ㅤㅤㅤㅤㅤㅤㅤㅤ 𓂃 ㅤㅤㅤㅤㅤㅤㅤㅤㅤ He 
 ISTP ㅤㅤㅤㅤㅤㅤㅤㅤㅤ 𓂃ㅤㅤㅤㅤㅤㅤㅤㅤㅤHemigay+fictionhearted
 
 
-<img width="400" height="37" alt="image" src="https://github.com/user-attachments/assets/9bf9409a-3457-4aad-a495-03eb0d502ec0" />
+<img width="400" height="37" alt="image" src="https://github.com/user-attachments/assets/7d76363d-511b-49b8-bbd5-9b231ac935fa" />
+
 
 
 🪽   I usually don't interact on ponytown, but would not mind striking up a convo if i were approached. (W2I, Or add my discord; Twezler)
@@ -15,4 +17,5 @@ ISTP ㅤㅤㅤㅤㅤㅤㅤㅤㅤ 𓂃ㅤㅤㅤㅤㅤㅤㅤㅤㅤHemigay+fictionh
 🤍  I am Tamsy's + Akutagawa's #1 fan. I am also a fictionheart of Akutagawa. 
 
 
-<img width="400" height="37" alt="image" src="https://github.com/user-attachments/assets/2ceeea35-361e-4e87-9593-4429f9897845" />
+<img width="400" height="37" alt="image" src="https://github.com/user-attachments/assets/347ab125-6fb8-481e-887b-7c4b7d699b3b" />
+
